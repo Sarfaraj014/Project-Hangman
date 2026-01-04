@@ -24,5 +24,6 @@ while True:
     else:
         maxlife=maxlife-1
         if maxlife==0:
+            print("you lost this game")
             break
     
